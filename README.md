@@ -2,6 +2,8 @@
 
 A lightweight Microsoft Edge extension for downloading a single MP4 with video and audio from the currently playing Bilibili video.
 
+[**Download the extension (ZIP)**](https://github.com/perdvct-stack/bilibili-edge-downloader/archive/refs/heads/main.zip)
+
 Works on desktop Microsoft Edge for Windows, macOS, and Linux. It uses Manifest V3 and does not include operating-system-specific code.
 
 ## Install
@@ -9,7 +11,7 @@ Works on desktop Microsoft Edge for Windows, macOS, and Linux. It uses Manifest 
 1. Download this repository using **Code → Download ZIP**, then extract it.
 2. Open `edge://extensions` in Microsoft Edge.
 3. Turn on **Developer mode**.
-4. Select **Load unpacked** and choose the extracted `bilibili-edge-downloader` folder (the folder containing `manifest.json`).
+4. Select **Load unpacked** and choose the extracted project folder containing `manifest.json`.
 5. Open a Bilibili video, start playback, then select the extension from the Edge toolbar.
 
 The extension is currently distributed as an unpacked project. Each user loads it locally, and updates must be downloaded and reloaded manually.
@@ -54,6 +56,8 @@ Released under the MIT License. See [LICENSE](LICENSE).
 
 一个适用于 Microsoft Edge 的轻量扩展，可将当前播放的 Bilibili 视频下载为包含影像与声音的单一 MP4。
 
+[**下载扩展（ZIP）**](https://github.com/perdvct-stack/bilibili-edge-downloader/archive/refs/heads/main.zip)
+
 支持 Windows、macOS 和 Linux 桌面版 Edge，使用 Manifest V3，不含特定操作系统代码。
 
 ## 安装
@@ -61,7 +65,7 @@ Released under the MIT License. See [LICENSE](LICENSE).
 1. 点击仓库中的 **Code → Download ZIP** 下载并解压。
 2. 在 Edge 地址栏打开 `edge://extensions`。
 3. 开启「开发人员模式」。
-4. 点击「加载解压缩的扩展」，选择解压后的 `bilibili-edge-downloader` 文件夹（其中应有 `manifest.json`）。
+4. 点击「加载解压缩的扩展」，选择解压后包含 `manifest.json` 的项目文件夹。
 5. 打开 Bilibili 视频并开始播放，再从 Edge 工具栏打开扩展。
 
 目前以未封装项目分发；每位使用者需在本机载入，更新需自行下载并重新载入。
