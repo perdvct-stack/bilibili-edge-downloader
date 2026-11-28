@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bilibili Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Bilibili Downloader</h1>
+    <p id="status" role="status">正在讀取目前播放內容…</p>
+    <section id="controls" hidden>
+      <label id="quality-label" for="quality">畫質</label>
+      <select id="quality"></select>
+      <button id="video" class="wide">下載有聲影片（單一 MP4）</button>
+      <p class="note">下載一個包含影片與音訊的檔案。若 Bilibili 未提供單檔格式，會顯示原因。</p>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
